@@ -1,4 +1,106 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/article-acouspirits",
+      "destination": "/article-20260510-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-ardbeg",
+      "destination": "/article-20260427-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-bigpeat",
+      "destination": "/article-20260416-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-brewdog",
+      "destination": "/article-20260405-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-cognac-vsop",
+      "destination": "/article-20260429-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-conosur",
+      "destination": "/article-20260418-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-ikawa-distillery",
+      "destination": "/article-20260509-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-kaminoshizuku-wine-vol1",
+      "destination": "/article-20260410-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-kilchoman",
+      "destination": "/article-20260420-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-kinobi",
+      "destination": "/article-20260419-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-louisjadot",
+      "destination": "/article-20260425-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-meikyoshisui",
+      "destination": "/article-20260430-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-robert-mondavi",
+      "destination": "/article-20260501-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-sagaminada",
+      "destination": "/article-20260513-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-sake-10",
+      "destination": "/article-20260404-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-senkin",
+      "destination": "/article-20260423-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-toyo-bijin",
+      "destination": "/article-20260416-02",
+      "permanent": true
+    },
+    {
+      "source": "/article-whisky-10",
+      "destination": "/article-20260328-01",
+      "permanent": true
+    },
+    {
+      "source": "/article-wine-10",
+      "destination": "/article-20260405-02",
+      "permanent": true
+    },
+    {
+      "source": "/article-xmas",
+      "destination": "/article-20261216-01",
+      "permanent": true
+    }
+  ]
 }
