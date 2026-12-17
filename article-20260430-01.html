@@ -674,8 +674,13 @@
         .then(function(html) {
           var el = document.getElementById('other-articles');
           el.innerHTML = html;
+          var shown = 0;
           el.querySelectorAll('.related-card').forEach(function(card) {
-            if (card.getAttribute('href') === 'article-20260430-01') card.style.display = 'none';
+            if (card.getAttribute('href') === 'article-20260430-01' || shown >= 6) {
+              card.style.display = 'none';
+            } else {
+              shown++;
+            }
           });
         });
     </script>
